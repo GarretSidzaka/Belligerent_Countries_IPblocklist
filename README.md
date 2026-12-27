@@ -1,6 +1,7 @@
 # Belligerent Countries IPblocklist
 ## Stay safe from bots and other BS
 
+https://github.com/GarretSidzaka/Belligerent_Countries_IPblocklist/blob/main/monty-python-and-the-holy-grail.gif?raw=true
 
 
 ### Windows setup
