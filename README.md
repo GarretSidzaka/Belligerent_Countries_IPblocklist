@@ -1,0 +1,13 @@
+# Belligerent Countries IPblocklist
+## Stay safe from bots and other BS
+
+### Windows setup
+
+```
+$ranges = Get-Content C:\part_aa
+New-NetFirewallRule -DisplayName "Block XX" -Direction Inbound -Action Block -RemoteAddress $ranges
+```
+Either repeat the command or just automate this.  You can also set Outbound and repeat to prevent packets going out
+
+### Linux setup
+coming soon
