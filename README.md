@@ -13,4 +13,10 @@ New-NetFirewallRule -DisplayName "Block XX" -Direction Inbound -Action Block -Re
 Either repeat the command or just automate this.  You can also set Outbound and repeat to prevent packets going out
 
 ### Linux setup
-coming soon
+```
+sudo su
+chmod +x IPv4_ipset_Blocklist.sh
+./IPv4_ipset_Blocklist.sh
+iptables -I INPUT -m set --match-set belligerent src -j DROP
+ipset save > /etc/ipset.conf
+```
