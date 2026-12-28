@@ -12,6 +12,7 @@ powershell.exe -noprofile -executionpolicy bypass -file .\IPv4_powershell_Blockl
 
 
 ### Linux setup
+Linux requres iptables as well as ipset to be present in the system. 
 ```
 sudo su
 chmod +x IPv4_ipset_Blocklist.sh
