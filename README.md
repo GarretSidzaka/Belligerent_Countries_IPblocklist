@@ -3,6 +3,8 @@
 
 ![monty python gif](https://github.com/GarretSidzaka/Belligerent_Countries_IPblocklist/blob/main/monty-python-and-the-holy-grail.gif)
 
+### Introduction
+Blocks all IP address blocks via CIDR from Afghanistan, Belarus, China, Iran, North Korea, Russia.
 
 ### Windows setup
 
