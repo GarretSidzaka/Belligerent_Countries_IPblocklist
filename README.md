@@ -7,11 +7,9 @@
 ### Windows setup
 
 ```
-$ranges = Get-Content C:\part_aa
-New-NetFirewallRule -DisplayName "Block XX" -Direction Inbound -Action Block -RemoteAddress $ranges
+powershell.exe -noprofile -executionpolicy bypass -file .\IPv4_powershell_Blocklist.ps1
 ```
-Either repeat the command or just automate this.  You can also set Outbound and repeat to prevent packets going out
-Edit: powershell automation coming soon
+
 
 ### Linux setup
 ```
